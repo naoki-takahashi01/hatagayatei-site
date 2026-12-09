@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="ja">
 <head>
@@ -395,6 +394,20 @@
     const talks = {
       "2026": [
         {
+          date: "2026.11.24",
+          event: "多摩.dev #5.75",
+          title: "ファミコンの裏技を思い出す",
+          deck: "15b8b4a6dc7342f684e38ce46566a6b0",
+          url: "https://speakerdeck.com/hiliteeternal/famikon-no-urawaza-o-omoidasu"
+        },
+        {
+          date: "2026.11.19",
+          event: "埼京.dev #5【完全オフレコLT】",
+          title: "可能性を潰すことのススメ",
+          deck: "9562d7ce649949cf9585ddd0444060a5",
+          url: "https://speakerdeck.com/hiliteeternal/kanousei-o-tsubusu-koto-no"
+        },
+        {
           date: "2026.10.24",
           event: "スクラム祭り2026 沖縄トラック",
           title: "コミュニティ立ち上げからアジャイルを学ぶ",
@@ -545,6 +558,20 @@
 
       "videos": [
         {
+          date: "2026.10.24",
+          event: "スクラム祭り2026 神奈川トラック",
+          title: "秦野アジャイルについて",
+          video: "mevikcCt3_Q",
+          url: "https://youtu.be/mevikcCt3_Q?si=g6kPX2BGx4vgiLaL"
+        },
+        {
+          date: "2026.10.24",
+          event: "スクラム祭り2026 沖縄トラック",
+          title: "コミュニティ立ち上げからアジャイルを学ぶ",
+          video: "ZPnx3CBPFpw",
+          url: "https://youtu.be/ZPnx3CBPFpw?si=AhbAyxI--ocR7tfX"
+        },
+        {
           date: "2026.06.28",
           event: "きのこカンファレンス2026",
           title: "40代で“やっとエンジニアになれた”――閉じた学びを開き、空の青さを知る",
@@ -588,6 +615,13 @@
       ],
 
       "tamadev": [
+        {
+          date: "2026.12.13",
+          event: "多摩.dev #6",
+          title: "TechTAMA 2026 Conference｜多摩.dev #6",
+          deck: "c7120c39baf74e76b61c15e87ff7d3e0",
+          url: "https://speakerdeck.com/hiliteeternal/techtama26conf"
+        },
         // 追加：多摩.dev #5.5
         {
           date: "2026.11.07",
@@ -631,7 +665,7 @@
           date: "2026.07.18",
           event: "多摩.dev #3.5 ゆるもく会",
           title: "多摩.dev #3.5",
-          deck: "52dbde5745fd41eeba90dfe3ee91fe4e"
+          deck: "52dbde5745fd41eeba90dfe3ee91de4e"
         },
         {
           date: "2026.06.11",
@@ -821,7 +855,6 @@
 
     Object.entries(talks).forEach(([section, items]) => {
       const grid = document.getElementById("grid-" + section);
-
       if (!grid) return;
 
       const fragment = document.createDocumentFragment();
